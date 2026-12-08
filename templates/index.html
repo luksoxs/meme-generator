@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head >
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <h1>Vnesi sliko</h1>
+            <form method="POST" enctype="multipart/form-data">
+                Vnesi text zgoraj: <input type ="text" name="top"></br>
+                Priloži sliko: <input type="file" name="slika"></br>
+                Vnesi text spodaj: <input type ="text" name="bottom"></br>
+                <button type="submit" name="button">Submit</button></br>
+            </form>
+            {% if meme %}
+                <img src="data:image/png;base64,{{ meme }}">
+            {% endif %}
+    </body>
+</html>
